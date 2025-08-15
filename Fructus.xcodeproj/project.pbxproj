@@ -1,0 +1,428 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9C68415C29BD367D00369213 /* SourceLinkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C68415B29BD367D00369213 /* SourceLinkView.swift */; };
+		9C68415E29BD395800369213 /* FruitNutrientsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C68415D29BD395800369213 /* FruitNutrientsView.swift */; };
+		9C68416029BDBE3E00369213 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C68415F29BDBE3E00369213 /* SettingsView.swift */; };
+		9C68416229BDD6E500369213 /* SettingsLabelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C68416129BDD6E500369213 /* SettingsLabelView.swift */; };
+		9C8FE0DB29BDF7FB00F54997 /* SettingsRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8FE0DA29BDF7FB00F54997 /* SettingsRowView.swift */; };
+		9C99E27F29BB570C0058118A /* FructusApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99E27E29BB570C0058118A /* FructusApp.swift */; };
+		9C99E28129BB570C0058118A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99E28029BB570C0058118A /* ContentView.swift */; };
+		9C99E28329BB570E0058118A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C99E28229BB570E0058118A /* Assets.xcassets */; };
+		9C99E28629BB570E0058118A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C99E28529BB570E0058118A /* Preview Assets.xcassets */; };
+		9C99E28F29BBDA4B0058118A /* FruitCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99E28E29BBDA4B0058118A /* FruitCardView.swift */; };
+		9C99E29129BBE4C20058118A /* StartButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99E29029BBE4C20058118A /* StartButtonView.swift */; };
+		9C99E29329BBE8770058118A /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99E29229BBE8770058118A /* OnboardingView.swift */; };
+		9C99E29629BBEB330058118A /* FruitModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99E29529BBEB330058118A /* FruitModel.swift */; };
+		9C99E29929BBEC920058118A /* FruitData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99E29829BBEC920058118A /* FruitData.swift */; };
+		9C99E29B29BC45350058118A /* FruitRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99E29A29BC45350058118A /* FruitRowView.swift */; };
+		9C99E29D29BC56F00058118A /* FruitDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99E29C29BC56F00058118A /* FruitDetailView.swift */; };
+		9C99E29F29BC5F240058118A /* FruitHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C99E29E29BC5F240058118A /* FruitHeaderView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		9C68415B29BD367D00369213 /* SourceLinkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourceLinkView.swift; sourceTree = "<group>"; };
+		9C68415D29BD395800369213 /* FruitNutrientsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FruitNutrientsView.swift; sourceTree = "<group>"; };
+		9C68415F29BDBE3E00369213 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		9C68416129BDD6E500369213 /* SettingsLabelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsLabelView.swift; sourceTree = "<group>"; };
+		9C8FE0DA29BDF7FB00F54997 /* SettingsRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsRowView.swift; sourceTree = "<group>"; };
+		9C99E27B29BB570C0058118A /* Fructus.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fructus.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C99E27E29BB570C0058118A /* FructusApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FructusApp.swift; sourceTree = "<group>"; };
+		9C99E28029BB570C0058118A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9C99E28229BB570E0058118A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9C99E28529BB570E0058118A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		9C99E28E29BBDA4B0058118A /* FruitCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FruitCardView.swift; sourceTree = "<group>"; };
+		9C99E29029BBE4C20058118A /* StartButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartButtonView.swift; sourceTree = "<group>"; };
+		9C99E29229BBE8770058118A /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		9C99E29529BBEB330058118A /* FruitModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FruitModel.swift; sourceTree = "<group>"; };
+		9C99E29829BBEC920058118A /* FruitData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FruitData.swift; sourceTree = "<group>"; };
+		9C99E29A29BC45350058118A /* FruitRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FruitRowView.swift; sourceTree = "<group>"; };
+		9C99E29C29BC56F00058118A /* FruitDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FruitDetailView.swift; path = Fructus/App/FruitDetailView.swift; sourceTree = SOURCE_ROOT; };
+		9C99E29E29BC5F240058118A /* FruitHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FruitHeaderView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9C99E27829BB570C0058118A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9C99E27229BB570C0058118A = {
+			isa = PBXGroup;
+			children = (
+				9C99E27D29BB570C0058118A /* Fructus */,
+				9C99E27C29BB570C0058118A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9C99E27C29BB570C0058118A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C99E27B29BB570C0058118A /* Fructus.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9C99E27D29BB570C0058118A /* Fructus */ = {
+			isa = PBXGroup;
+			children = (
+				9C99E29729BBEC7F0058118A /* Data */,
+				9C99E29429BBEB170058118A /* Model */,
+				9C99E28D29BBDA1F0058118A /* View */,
+				9C99E28C29BBD9E00058118A /* App */,
+				9C99E28229BB570E0058118A /* Assets.xcassets */,
+				9C99E28429BB570E0058118A /* Preview Content */,
+			);
+			path = Fructus;
+			sourceTree = "<group>";
+		};
+		9C99E28429BB570E0058118A /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				9C99E28529BB570E0058118A /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		9C99E28C29BBD9E00058118A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9C99E27E29BB570C0058118A /* FructusApp.swift */,
+				9C99E28029BB570C0058118A /* ContentView.swift */,
+				9C99E29229BBE8770058118A /* OnboardingView.swift */,
+				9C99E29C29BC56F00058118A /* FruitDetailView.swift */,
+				9C68415F29BDBE3E00369213 /* SettingsView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9C99E28D29BBDA1F0058118A /* View */ = {
+			isa = PBXGroup;
+			children = (
+				9C99E28E29BBDA4B0058118A /* FruitCardView.swift */,
+				9C99E29029BBE4C20058118A /* StartButtonView.swift */,
+				9C99E29A29BC45350058118A /* FruitRowView.swift */,
+				9C99E29E29BC5F240058118A /* FruitHeaderView.swift */,
+				9C68415B29BD367D00369213 /* SourceLinkView.swift */,
+				9C68415D29BD395800369213 /* FruitNutrientsView.swift */,
+				9C68416129BDD6E500369213 /* SettingsLabelView.swift */,
+				9C8FE0DA29BDF7FB00F54997 /* SettingsRowView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		9C99E29429BBEB170058118A /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				9C99E29529BBEB330058118A /* FruitModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		9C99E29729BBEC7F0058118A /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				9C99E29829BBEC920058118A /* FruitData.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9C99E27A29BB570C0058118A /* Fructus */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C99E28929BB570E0058118A /* Build configuration list for PBXNativeTarget "Fructus" */;
+			buildPhases = (
+				9C99E27729BB570C0058118A /* Sources */,
+				9C99E27829BB570C0058118A /* Frameworks */,
+				9C99E27929BB570C0058118A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Fructus;
+			productName = Fructus;
+			productReference = 9C99E27B29BB570C0058118A /* Fructus.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9C99E27329BB570C0058118A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					9C99E27A29BB570C0058118A = {
+						CreatedOnToolsVersion = 14.2;
+					};
+				};
+			};
+			buildConfigurationList = 9C99E27629BB570C0058118A /* Build configuration list for PBXProject "Fructus" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9C99E27229BB570C0058118A;
+			productRefGroup = 9C99E27C29BB570C0058118A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9C99E27A29BB570C0058118A /* Fructus */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9C99E27929BB570C0058118A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C99E28629BB570E0058118A /* Preview Assets.xcassets in Resources */,
+				9C99E28329BB570E0058118A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9C99E27729BB570C0058118A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C99E29929BBEC920058118A /* FruitData.swift in Sources */,
+				9C68415C29BD367D00369213 /* SourceLinkView.swift in Sources */,
+				9C8FE0DB29BDF7FB00F54997 /* SettingsRowView.swift in Sources */,
+				9C99E28F29BBDA4B0058118A /* FruitCardView.swift in Sources */,
+				9C99E29B29BC45350058118A /* FruitRowView.swift in Sources */,
+				9C68415E29BD395800369213 /* FruitNutrientsView.swift in Sources */,
+				9C99E29129BBE4C20058118A /* StartButtonView.swift in Sources */,
+				9C99E29D29BC56F00058118A /* FruitDetailView.swift in Sources */,
+				9C99E28129BB570C0058118A /* ContentView.swift in Sources */,
+				9C68416029BDBE3E00369213 /* SettingsView.swift in Sources */,
+				9C99E29F29BC5F240058118A /* FruitHeaderView.swift in Sources */,
+				9C68416229BDD6E500369213 /* SettingsLabelView.swift in Sources */,
+				9C99E29329BBE8770058118A /* OnboardingView.swift in Sources */,
+				9C99E29629BBEB330058118A /* FruitModel.swift in Sources */,
+				9C99E27F29BB570C0058118A /* FructusApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9C99E28729BB570E0058118A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9C99E28829BB570E0058118A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9C99E28A29BB570E0058118A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Fructus/Preview Content\"";
+				DEVELOPMENT_TEAM = PU22F8J8A2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.albraa.Fructus;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9C99E28B29BB570E0058118A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Fructus/Preview Content\"";
+				DEVELOPMENT_TEAM = PU22F8J8A2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.albraa.Fructus;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9C99E27629BB570C0058118A /* Build configuration list for PBXProject "Fructus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C99E28729BB570E0058118A /* Debug */,
+				9C99E28829BB570E0058118A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C99E28929BB570E0058118A /* Build configuration list for PBXNativeTarget "Fructus" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C99E28A29BB570E0058118A /* Debug */,
+				9C99E28B29BB570E0058118A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9C99E27329BB570C0058118A /* Project object */;
+}
